@@ -4,7 +4,7 @@
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 ![Version: v0.1.0](https://img.shields.io/badge/version-v0.1.0-informational)
-![Status: trialed](https://img.shields.io/badge/status-trialed%2C%20private-lightgrey)
+![Status: trialed](https://img.shields.io/badge/status-trialed-informational)
 ![Upstream: pstack 0.15.50](https://img.shields.io/badge/upstream-pstack%200.15.50-555)
 
 An unofficial port of [pstack](https://github.com/cursor/plugins/tree/main/pstack)
@@ -27,7 +27,7 @@ dictation app:
 - blind Codex review **passed**
 - the PR was **merged**
 
-The repository is private for now; a public release is the next decision.
+The repository went public on 2026-12-01.
 
 ## Why a Muse version?
 
@@ -113,7 +113,7 @@ hand translation of pstack itself:
   integrated by Muse, cross-reviewed by Codex. Released as v0.1.0.
 - [x] **Phase 2 — trial** (2026-12-01). One real bug-fix issue end to end;
   PR merged.
-- [ ] **Phase 3 — release.** Public release decision by the maintainer.
+- [x] **Phase 3 — release** (2026-12-01). Released publicly by the maintainer.
 - [ ] **v0.2** — feature playbook with an `arena` alternative.
 
 ## License and attribution
