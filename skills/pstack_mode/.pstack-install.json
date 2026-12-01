@@ -1,0 +1,41 @@
+{
+  "skill": "pstack_mode",
+  "version": "0.1.0",
+  "repo": "kuhku/pstack-for-muse",
+  "repo_commit": "c654d370ab3553b949da6fd3bdef383b8d26ce7a",
+  "upstream": {
+    "repo": "cursor/plugins",
+    "path": "pstack",
+    "version": "0.15.50",
+    "commit": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9"
+  },
+  "files": {
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "NOTICE.md": "5488a18609865916b462d09edae93901d2840ef309ced3f5c898fdb4f5ab9314",
+    "SKILL.md": "b38d27632a4e9ff9d7a8fcccaf7901688220772a58ab1e00c3970edc5ff59da3",
+    "divergences.md": "98ad5a269ea9823b0937a78db8e74d5d016b2948cc93e6f77c1043ad1329578a",
+    "muse-adapter.md": "b44f5c8cd028624ac0c89bb51e221e23650d1cc79f6dda1d003da747a3ad1437",
+    "playbooks/bug-fix.md": "0825aec532c6a97e4d1083c4823e3a99aecc4fb4e506824b82eed0ad522513ab",
+    "playbooks/investigation.md": "fa397a68d8f3ccef8f72b8d9653c24d6470bce8dfb5a90814a9b84598a15f162",
+    "playbooks/opening-a-pr.md": "f1f0a8b05c283585aca238988bcaa49a61abffb634423f37a33a0b050e51cec5",
+    "playbooks/pause-safely.md": "aad02bae7f4bd80f4d3bce728b4a1c3c4e6260eaf7107482f0cc4ae498c2c4d0",
+    "playbooks/session-pickup.md": "0948ba0a2cb52aed4982f8a0cafbf329e0a975c7615707bc7941d3a5c7597b89",
+    "principles/INDEX.md": "c3080aa9d6b7201e9cf73c722f44d38597c0ff36488d498f8a98d5dcadc57355",
+    "skill.yaml": "2f3ec7e9034158e79a2569e0f4e41b8cdc2bdf7ba9cf41413967519751669256",
+    "upstream-map.md": "8cfa82f2355dbd14995c25fed40147a5824cec34b51993c2e3c82f9989d83dd0",
+    "upstream/skills/poteto-mode/SKILL.md": "7aa026dc1fad7db0ea1ff39171e6b768ee99d03a7f46d0b9cd38973511251d81",
+    "upstream/skills/poteto-mode/playbooks/bug-fix.md": "eef68686ea0128d36979c39ce88f5cd5c248eb4e58f1ca3229692b9902961170",
+    "upstream/skills/poteto-mode/playbooks/investigation.md": "1009fdb6596a9c06cb93e224ec86bfb60226f2c603474c968a4f2c2983e96a69",
+    "upstream/skills/poteto-mode/playbooks/opening-a-pr.md": "a14cf04833cd6a3eb899fb8814759c937294d0faa3da1ef09d568f45002026b4",
+    "upstream/skills/poteto-mode/playbooks/pause-safely.md": "77968cfe5f4a71a8cd33e0ae8ffcdbd88dd693a212c240457773e6c40c96c21d",
+    "upstream/skills/poteto-mode/playbooks/session-pickup.md": "15a6b61eeb89e2dd66ab8254f7c6807694a06eb103342983a7620f10c942ecf9",
+    "upstream/skills/poteto-mode/worker.md": "d051060527ab1649fb1e69d1e7d416950264f9955c3de3635c0d63569f1b90d8",
+    "upstream/skills/principle-fix-root-causes/SKILL.md": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
+    "upstream/skills/principle-guard-the-context-window/SKILL.md": "af0b9dd70b43628ce4a59a4d332e9d9ad055084e460f430e7a757495c627e81a",
+    "upstream/skills/principle-laziness-protocol/SKILL.md": "1be6e7a435f26a75a76eb848b9c3d611b9977d0f5822361753244da25ca3ca45",
+    "upstream/skills/principle-make-operations-idempotent/SKILL.md": "76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5",
+    "upstream/skills/principle-prove-it-works/SKILL.md": "3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25",
+    "upstream/skills/principle-sequence-verifiable-units/SKILL.md": "ab0cc331cf317c07bb0ed6dd13ee9f618338b36e4e851521977bc5c4a8d429e1",
+    ".pstack-install.json": "self"
+  }
+}
