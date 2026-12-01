@@ -50,20 +50,12 @@ So this port **maps** pstack's primitives onto Muse's rather than copying files:
 
 ## How it works
 
-```
-  you / issue / brief says "pstack_mode"
-                 │
-                 ▼
-        Muse (tech lead) ── picks a playbook, opens run.md
-                 │
-                 ▼
-        Claude Code implements ── evidence for every step
-                 │
-                 ▼
-        Codex reviews blind ── author's conclusions withheld
-                 │
-                 ▼
-        human gate ── merge · scope changes · external sends · production writes
+```mermaid
+flowchart TD
+    A["You / issue / brief says &quot;pstack_mode&quot;"] --> B["Muse (tech lead)<br/>picks a playbook, opens run.md"]
+    B --> C["Claude Code implements<br/>evidence for every step"]
+    C --> D["Codex reviews blind<br/>author's conclusions withheld"]
+    D --> E["Human gate<br/>merge - scope changes - external sends - production writes"]
 ```
 
 - **Strictly opt-in.** Nothing starts on its own. Without an explicit
