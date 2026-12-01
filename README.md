@@ -4,9 +4,10 @@ Unofficial port of [pstack](https://github.com/cursor/plugins/tree/main/pstack) 
 Lauren Tan ([poteto](https://x.com/poteto)) for [Muse](https://muse.ai) —
 the personal agent that acts as a tech lead over Claude Code and Codex.
 
-> **Status: design phase.** Nothing here is usable yet. The first step is a
-> three-way design round: independent proposals from Claude Code and Codex,
-> reconciled by Muse. See `docs/design-brief.md`.
+> **Status: design decided (2026-12-01), implementation next.** Nothing here
+> is usable yet. The design was settled by a three-way round — independent
+> proposals from Claude Code and Codex, an audit of the actual upstream files,
+> reconciled by Muse — and is recorded in `docs/design.md`.
 
 ## Why a Muse version?
 
@@ -19,7 +20,7 @@ So this port maps pstack's primitives onto Muse's, instead of copying files:
 
 | pstack (Cursor) | pstack-for-muse |
 | --- | --- |
-| `/poteto-mode` in the editor | a `poteto-mode` skill Muse runs as tech lead |
+| `/poteto-mode` in the editor | a `pstack_mode` skill Muse runs as tech lead |
 | subagents in one session | Muse subagents + Claude Code / Codex sessions via relay |
 | `arena` / `swarm` | parallel independent runs, best parts reconciled by Muse |
 | `interrogate` | cross-model review (the author never reviews their own work) |
@@ -28,8 +29,9 @@ So this port maps pstack's primitives onto Muse's, instead of copying files:
 
 ## Roadmap
 
-1. **Phase 0 — design.** Independent proposals from Claude Code and Codex on a
-   shared brief, reconciled by Muse into `docs/design.md`.
+1. **Phase 0 — design. (done, 2026-12-01)** Independent proposals from Claude
+   Code and Codex on a shared brief, plus an audit round over the upstream
+   files, reconciled by Muse into `docs/design.md`.
 2. **Phase 1 — implementation.** Claude Code implements, Muse integrates and
    tests it as custom skills, Codex cross-reviews (upstream fidelity, license
    compliance, safety of any hooks/scripts).
