@@ -1,0 +1,5 @@
+name: "pstack_mode"
+title: "pstack_mode (opt-in pstack execution layer for Muse)"
+description: "Opt-in, per-issue execution layer that adapts pstack 0.15.50 (cursor/plugins, Lauren Tan, MIT) to Muse: investigation, bug-fix, session-pickup, pause-safely and opening-a-pr playbooks with completion conditions and evidence. Use ONLY when explicitly invoked or when an issue/brief opts in to pstack_mode; otherwise use plain relay work. relay / review_filter / external_agent_routing stay canonical. pstack の Muse 版：issue 単位の opt-in でのみ起動する作業規律。"
+category: "Work and knowledge"
+include_in_prompt: false
